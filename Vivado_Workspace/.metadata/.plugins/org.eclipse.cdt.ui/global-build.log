@@ -1,0 +1,12 @@
+Nothing to build in platform 'hope'
+
+11:05:05 **** Build of configuration Debug for project helo ****
+make all 
+make: Nothing to be done for 'all'.
+11:05:06 **** Build of configuration Debug for project helo_system ****
+make all 
+Generating bif file for the system project
+generate_system_bif.bat 61798 C:/Users/Johan/Documents/RayProjectContinued/project_3/hope/export/hope/hope.xpfm standalone_domain C:/Users/Johan/Documents/RayProjectContinued/project_3/helo_system/Debug/system.bif
+sdcard_gen --xpfm C:/Users/Johan/Documents/RayProjectContinued/project_3/hope/export/hope/hope.xpfm --sys_config hope --bif C:/Users/Johan/Documents/RayProjectContinued/project_3/helo_system/Debug/system.bif --bitstream C:/Users/Johan/Documents/RayProjectContinued/project_3/helo/_ide/bitstream/design_1_wrapper.bit --elf C:/Users/Johan/Documents/RayProjectContinued/project_3/helo/Debug/helo.elf,psu_cortexa53_0
+creating BOOT.BIN using C:/Users/Johan/Documents/RayProjectContinued/project_3/helo/_ide/bitstream/design_1_wrapper.bit
+Running C:/Xilinx/Vitis/2022.2/bin/bootgen -arch zynqmp -image C:/Users/Johan/Documents/RayProjectContinued/project_3/helo_system/Debug/sd_card_temp/boot.bif -w -o i BOOT.BIN
